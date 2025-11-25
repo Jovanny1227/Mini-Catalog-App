@@ -1,0 +1,67 @@
+.list-container {
+  width: 80%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+h2 {
+  font-size: 22px;
+  color: #222;
+  text-align: center;
+  margin-bottom: 22px;
+}
+
+.empty-message {
+  text-align: center;
+  font-size: 15px;
+  color: #7a7a7a;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+.product-card {
+  background: #fff;
+  padding: 16px 20px;
+  border-radius: 12px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: .2s;
+}
+
+.product-card:hover {
+  transform: translateY(-3px);
+}
+
+.product-info h3 {
+  margin: 0 0 6px;
+  font-size: 17px;
+  font-weight: 600;
+  color: #222;
+}
+
+.price {
+  margin: 0;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 15px;
+}
+
+.btn-delete {
+  background: red;
+  color: white;
+  border: 1px solid black;
+  cursor: pointer;
+  font-size: 20px;
+  transition: .2s;
+}
+
+.btn-delete:hover {
+  transform: scale(1.2);
+  color: #ef4444;
+}
